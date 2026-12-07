@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "conferences": [
   {
    "slug": "44con",
@@ -48,7 +48,7 @@
    "lat": 51.5074,
    "lon": -0.1278,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "unprompted",
@@ -113,7 +113,17 @@
    "lon": -122.4194,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07",
+   "date_hints": [
+    {
+     "date": "May 4–6, 2027",
+     "ctx": "III [un]prompted III registration is open! Tentative dates: May 4–6, 2027 Tentative location: San Francisco, CA (These are not finali"
+    },
+    {
+     "date": "February 16, 2027",
+     "ctx": "sco, CA (These are not finalized.) Call for Papers opens on February 16, 2027. Get In-Person Ticket Get Virtual Ticket Supporting Organiz"
+    }
+   ]
   },
   {
    "slug": "apres-cyber-slopes",
@@ -204,7 +214,7 @@
    "lon": 8.5417,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -281,7 +291,7 @@
    "last_verified": "2026-09-23",
    "lat": 38.9366852,
    "lon": -77.185843,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "balccon",
@@ -342,7 +352,7 @@
    "lon": 19.8335,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -395,7 +405,7 @@
    "lat": 46.8721,
    "lon": -113.994,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "black-hat-europe",
@@ -525,7 +535,7 @@
    "lon": -87.6298,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -679,7 +689,7 @@
    "last_verified": "2026-09-23",
    "lat": 51.0281381,
    "lon": 4.4803453,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-albany",
@@ -787,7 +797,7 @@
    "last_verified": "2026-09-23",
    "lat": 35.0844,
    "lon": -106.6504,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-atlanta",
@@ -848,7 +858,7 @@
    "lat": 33.749,
    "lon": -84.388,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-berlin",
@@ -919,7 +929,7 @@
    "lat": 52.52,
    "lon": 13.405,
    "typical_month": 11,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-birmingham",
@@ -971,7 +981,7 @@
    "lat": 52.4948994,
    "lon": -1.8518439,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-birmingham-usa",
@@ -987,6 +997,14 @@
      "dates_status": "announced",
      "last_verified": "2026-09-23",
      "venue": "BSidesBirmingham USA"
+    },
+    {
+     "year": 2027,
+     "deadlines": [],
+     "source": "estimated from previous year",
+     "start_date": "2027-12-04",
+     "dates_status": "estimated",
+     "notes": "Estimated: same weekend as 2026 (2026-12-05). Confirm on the website."
     }
    ],
    "source": "bsides.org",
@@ -996,7 +1014,15 @@
    "website": "http://bsidesbham.org/",
    "lat": 33.5186,
    "lon": -86.8104,
-   "description": null
+   "description": null,
+   "typical_month": 12,
+   "date_hints": [
+    {
+     "date": "December 5, 2026",
+     "ctx": "Conference is December 5, 2026 Tickets are on sale! Go to our Linktree for updates and det"
+    }
+   ],
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-bloomington",
@@ -1054,7 +1080,7 @@
    "last_verified": "2026-09-23",
    "lat": 39.1653,
    "lon": -86.5264,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-boulder",
@@ -1119,7 +1145,7 @@
    "lon": -105.2705,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-bozeman",
@@ -1270,7 +1296,7 @@
      "ctx": "e Conference 2027 CFP Get Involved Sponsorship Blog Contact June 5, 2027 BSides Buffalo 6.0 - Hack Around And Find Out! Canisius Uni"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-cache",
@@ -1333,7 +1359,7 @@
      "ctx": "ealth Sciences Building 1301 North 600 West Logan, UT 84321 September 17, 2027 Grab Your Ticket BSidesCache is run by a 501(c)(3) non-prof"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-calgary",
@@ -1381,7 +1407,7 @@
    "lon": -114.0719,
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-cambridge-ma",
@@ -1455,7 +1481,7 @@
    "lat": 42.3876,
    "lon": -71.0995,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-charleston",
@@ -1535,7 +1561,7 @@
    "lon": -79.9311,
    "typical_month": 11,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsidescharm",
@@ -1649,7 +1675,7 @@
    "last_verified": "2026-09-23",
    "lat": 41.8781,
    "lon": -87.6298,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-cleveland",
@@ -1706,7 +1732,7 @@
    "lat": 41.4993,
    "lon": -81.6944,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-clt",
@@ -1760,7 +1786,7 @@
    "lat": 35.2271,
    "lon": -80.8431,
    "typical_month": 3,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-columbus",
@@ -1818,7 +1844,7 @@
    "last_verified": "2026-09-23",
    "lat": 39.8428215,
    "lon": -82.805646,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-ct",
@@ -1888,7 +1914,7 @@
    "lon": -73.2613,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-dayton",
@@ -2026,7 +2052,7 @@
    "lat": 39.6837,
    "lon": -75.7497,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-denver",
@@ -2077,7 +2103,7 @@
    "last_verified": "2026-09-23",
    "lat": 39.7392,
    "lon": -104.9903,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-detroit",
@@ -2121,7 +2147,7 @@
    "lat": 42.3314,
    "lon": -83.0458,
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-dfw",
@@ -2198,7 +2224,7 @@
    "last_verified": "2026-09-23",
    "lat": 32.7767,
    "lon": -96.797,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-dsm",
@@ -2238,7 +2264,7 @@
    "last_verified": "2026-09-23",
    "lat": 41.7320796,
    "lon": -93.605092,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-edmonton",
@@ -2365,7 +2391,7 @@
    "last_verified": "2026-09-23",
    "lat": 40.3267,
    "lon": -78.922,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-fort-wayne",
@@ -2415,7 +2441,7 @@
    "lat": 41.0793,
    "lon": -85.1394,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-frankfurt",
@@ -2490,7 +2516,7 @@
    "lon": 8.6821,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-fredericton",
@@ -2536,7 +2562,7 @@
    "last_verified": "2026-09-23",
    "lat": 45.9636,
    "lon": -66.6431,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-galway",
@@ -2640,7 +2666,7 @@
    "lat": 34.8526,
    "lon": -82.394,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-groningen",
@@ -2789,7 +2815,7 @@
    "lat": 36.8508,
    "lon": -76.2859,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-hbg",
@@ -2906,7 +2932,7 @@
    "lat": 29.7604,
    "lon": -95.3698,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-idaho-falls",
@@ -3225,7 +3251,7 @@
    "lat": 36.1699,
    "lon": -115.1398,
    "typical_month": 8,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-leeds",
@@ -3513,7 +3539,7 @@
    "lat": 49.503,
    "lon": 5.947,
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-memphis",
@@ -3563,7 +3589,7 @@
    "last_verified": "2026-09-23",
    "lat": 35.1495,
    "lon": -90.049,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-milwaukee",
@@ -3769,7 +3795,7 @@
    "lat": 38.8816,
    "lon": -77.091,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-nyc",
@@ -3841,7 +3867,7 @@
    "lat": 40.7128,
    "lon": -74.006,
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-ok",
@@ -3906,7 +3932,7 @@
    "lat": 35.9551,
    "lon": -96.0089,
    "typical_month": 4,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": [
     {
      "date": "April 5-9, 2027",
@@ -3990,7 +4016,7 @@
    "last_verified": "2026-09-23",
    "lat": 28.5383,
    "lon": -81.3792,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-peoria",
@@ -4072,7 +4098,7 @@
      "ctx": "Call for Papers Call for Volunteers BSides Peoria Saturday, October 23rd, 2027 - Bradley University - Peoria, Illinois 00 Days 00 Hours 00"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-philly",
@@ -4564,7 +4590,7 @@
    "lon": -79.9414,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-roc",
@@ -4592,7 +4618,7 @@
      "start_date": "2027-03-20",
      "end_date": "2027-03-21",
      "dates_status": "announced",
-     "last_verified": "2026-11-30",
+     "last_verified": "2026-12-07",
      "venue": "BSidesROC",
      "notes": "Training day Mar 20, conference Mar 21"
     }
@@ -4689,7 +4715,7 @@
    "lat": 32.7157,
    "lon": -117.1611,
    "typical_month": 4,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": [
     {
      "date": "March 27, 2027",
@@ -4841,7 +4867,7 @@
    "lat": 37.7749,
    "lon": -122.4194,
    "typical_month": 3,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": []
   },
   {
@@ -5026,7 +5052,7 @@
    "lon": -75.1118,
    "typical_month": 4,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-space-coast",
@@ -5110,7 +5136,7 @@
    "lat": 47.5615,
    "lon": -52.7126,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-st-pete",
@@ -5197,7 +5223,7 @@
    "last_verified": "2026-09-23",
    "lat": 38.627,
    "lon": -90.1994,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-tampa",
@@ -5284,7 +5310,7 @@
      "ctx": "TF or village? + Through the call for proposals, open until December 31, 2026 at 5 PM EST. One form takes all four: talks (keynotes inclu"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-tlv",
@@ -5361,7 +5387,7 @@
    "lat": 32.0852997,
    "lon": 34.7818064,
    "typical_month": 11,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-toronto",
@@ -5469,7 +5495,7 @@
    "last_verified": "2026-09-23",
    "lat": 49.2827,
    "lon": -123.1207,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-vi",
@@ -5526,7 +5552,7 @@
    "lat": 48.4284,
    "lon": -123.3656,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-saskatoon",
@@ -5581,7 +5607,7 @@
    "last_verified": "2026-09-23",
    "lat": 52.1332,
    "lon": -106.67,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides312",
@@ -5647,7 +5673,7 @@
    "lon": -87.6298,
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-augusta",
@@ -5709,7 +5735,7 @@
      "ctx": "sta Cybersecurity Conference / Augusta, Georgia Next Event: October 23, 2027 Day(s) : Hour(s) : Minute(s) : Second(s) What is BSides? Ea"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-cos",
@@ -5763,7 +5789,7 @@
    "lat": 38.8339,
    "lon": -104.8214,
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-ics-ot",
@@ -5823,7 +5849,7 @@
    "lat": 25.7617,
    "lon": -80.1918,
    "typical_month": 2,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": [
     {
      "date": "February 8, 2027",
@@ -6002,7 +6028,7 @@
      "ctx": "Twitter LinkedIn hello@bsidesmtl.ca FR BSides Montreal 2027 September 11th 2027 Grande Bibliothèque - BAnQ (475 Boul. de Maisonneuve E, Mon"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-nepa",
@@ -6079,7 +6105,7 @@
    "lon": -75.8813,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-ot-uk",
@@ -6271,7 +6297,7 @@
      "ctx": "December 1st help us get a bigger boat, and prices go up on January 1st, 2027. About BSides PDX BSides Portland is a tax-exempt charitabl"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "bsides-satx",
@@ -6442,7 +6468,7 @@
      "start_date": "2027-06-11",
      "end_date": "2027-06-12",
      "dates_status": "announced",
-     "last_verified": "2026-11-30",
+     "last_verified": "2026-12-07",
      "venue": "BSidesSWFL"
     }
    ],
@@ -6562,10 +6588,13 @@
     {
      "year": 2027,
      "deadlines": [],
-     "source": "estimated from previous year",
-     "start_date": "2027-06-15",
-     "dates_status": "estimated",
-     "notes": "Estimated: same weekend as 2026 (2026-06-16). Confirm on the website."
+     "source": "bsides.org",
+     "start_date": "2027-06-22",
+     "dates_status": "announced",
+     "notes": null,
+     "end_date": "2027-06-23",
+     "last_verified": "2026-12-07",
+     "venue": "BSidesUmeå"
     }
    ],
    "source": "spreadsheet",
@@ -6634,7 +6663,7 @@
    "lon": 15.2314,
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "burning-river-cyber-con",
@@ -6709,7 +6738,7 @@
    "lat": 41.4993,
    "lon": -81.6944,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "c0c0n",
@@ -6780,8 +6809,8 @@
      "ctx": "ec 2026 20 th Anniversary Hacking & Cyber Security Briefing September 24-25, 2027 Grand Hyatt, Kochi, India c0c0n CXO Connect 23 Sep 2027 Pre"
     },
     {
-     "date": "01 Dec 2026",
-     "ctx": "6 Contact Us Get Tickets Coming up Call for Trainings opens 01 Dec 2026 20 th Anniversary Hacking & Cyber Security Briefing Septemb"
+     "date": "31 Dec 2026",
+     "ctx": "Tickets Now open Call for Trainings is now open - submit by 31 Dec 2026 20 th Anniversary Hacking & Cyber Security Briefing Septemb"
     },
     {
      "date": "23 Sep 2027",
@@ -6796,19 +6825,19 @@
      "ctx": "t 23 Sep 2027 Pre-Conference 21-23 Sep 2027 Post-Conference 26-28 Sep 2027 Get Your Ticket Explore the 8 Days 000 Days 00 Hours 00 Min"
     },
     {
-     "date": "31 Dec 2026",
-     "ctx": "llow us Now open Call for Trainings is now open - submit by 31 Dec 2026 Tickets Join the wait list for early-bird passes Now open C"
-    },
-    {
      "date": "21-23 September 2027",
      "ctx": "Phases 8 Days Endless Possibilities Pre-Conference Training 21-23 September 2027 Tue 21 Wed 22 Thu 23 Hands-on trainings to level up your sk"
     },
     {
      "date": "23 September 2027",
      "ctx": "ands-on trainings to level up your skills c0c0n CXO Connect 23 September 2027 Thu 23 Leadership dialogue for CXOs & decision makers Main"
+    },
+    {
+     "date": "24-25 September 2027",
+     "ctx": "dership dialogue for CXOs & decision makers Main Conference 24-25 September 2027 Fri 24 Sat 25 Talks, Panels, Villages, CTFs & More Post-Con"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "cackalackycon",
@@ -6971,7 +7000,7 @@
    "last_verified": "2026-09-23",
    "lat": 49.2827,
    "lon": -123.1207,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": []
   },
   {
@@ -7057,7 +7086,7 @@
    "lat": 35.7796,
    "lon": -78.6382,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "ccc-camp",
@@ -7089,7 +7118,7 @@
    "last_verified": "2026-09-23",
    "lat": 51.2899215,
    "lon": 8.2874153,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "ccc-congress",
@@ -7177,7 +7206,7 @@
    "lon": -90.5776,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "date_hints": []
   },
   {
@@ -7222,7 +7251,7 @@
    "lat": 33.749,
    "lon": -84.388,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -7322,7 +7351,7 @@
    "lon": -97.114,
    "typical_month": 3,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -7379,7 +7408,7 @@
      "ctx": "s are due from workshop leaders 13-14 Nov 2026: Conference! 31 Dec 2026: Lab will remain available at least until end of year. Feb/"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -7424,7 +7453,7 @@
    "lat": 48.2082,
    "lon": 16.3738,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "defcon-singapore",
@@ -7625,7 +7654,7 @@
    "sponsor_url": "https://www.dianainitiative.org/sponsors-donors/sponsors-2026",
    "typical_month": 5,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "districtcon",
@@ -7747,7 +7776,13 @@
    "last_verified": "2026-09-23",
    "lat": -34.6095579,
    "lon": -58.3887904,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07",
+   "date_hints": [
+    {
+     "date": "May 14–15, 2027",
+     "ctx": "to a stronger, more connected hacker community. Join us on May 14–15, 2027, at the Broward County Convention Center in Fort Lauderdale"
+    }
+   ]
   },
   {
    "slug": "ekoparty-miami",
@@ -7797,8 +7832,13 @@
    "last_verified": "2026-09-23",
    "lat": 25.7907,
    "lon": -80.13,
-   "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "date_hints": [
+    {
+     "date": "May 14–15, 2027",
+     "ctx": "Leading Hacking & Cybersecurity Conference Returns to Miami May 14–15, 2027 The meeting point for hackers, security researchers and cyb"
+    }
+   ],
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -7845,7 +7885,7 @@
    "lon": 9.9937,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "emf-camp",
@@ -7869,7 +7909,7 @@
    "last_verified": "2026-09-23",
    "lat": 52.0326918,
    "lon": -2.3910882,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "grrcon",
@@ -7932,7 +7972,7 @@
    "lon": -85.6522523,
    "type": "hacker",
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "guildcon",
@@ -7994,7 +8034,7 @@
    "lat": 40.4406,
    "lon": -79.9959,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hack-glasgow",
@@ -8051,7 +8091,7 @@
      "ctx": "gether, we Hack Glasgow. Next scheduled event DATE Saturday 31st July 2027 LOCATION Citizens Theatre, Glasgow, G5 9DS Get Tickets Abou"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -8115,8 +8155,33 @@
    "lat": 25.9426915,
    "lon": -80.1218486,
    "typical_month": 5,
-   "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "date_hints": [
+    {
+     "date": "May 10–15, 2027",
+     "ctx": "HackMiami XIV · May 10–15, 2027 · Call for Papers Open HackMiami Home CFP Trainings Confere"
+    },
+    {
+     "date": "May 10 – 13, 2027",
+     "ctx": "Are About Get Tickets Get Tickets HackMiami XIV Trainings: May 10 – 13, 2027 · Marenas Beach Resort, Sunny Isles Beach Main Conference w"
+    },
+    {
+     "date": "May 14 – 15, 2027",
+     "ctx": "ch Resort, Sunny Isles Beach Main Conference with Ekoparty: May 14 – 15, 2027 · Broward County Convention Center, Fort Lauderdale Get Tic"
+    },
+    {
+     "date": "May 14–15, 2027",
+     "ctx": "ts your research HackMiami XIV takes place Friday–Saturday, May 14–15, 2027 , at the Broward County Convention Center in Fort Lauderdal"
+    },
+    {
+     "date": "Feb 28, 2027",
+     "ctx": "chedule is published once speakers are confirmed. Key dates Feb 28, 2027 CFP closes (Sunday) March 2027 Speakers notified by email M"
+    },
+    {
+     "date": "May 10–13, 2027",
+     "ctx": "18683 Collins Avenue Sunny Isles Beach, FL 33160 Trainings: May 10–13, 2027 Hotel block & code: TBA on hackmiami.com Tickets: Training"
+    }
+   ],
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -8134,6 +8199,14 @@
      "dates_status": "announced",
      "notes": "Date from infosec-conferences.com listing",
      "last_verified": "2026-09-23"
+    },
+    {
+     "year": 2027,
+     "deadlines": [],
+     "source": "estimated from previous year",
+     "start_date": "2027-12-03",
+     "dates_status": "estimated",
+     "notes": "Estimated: same weekend as 2026 (2026-12-04). Confirm on the website."
     }
    ],
    "website": "https://hackredcon.com/",
@@ -8148,7 +8221,8 @@
    "contact_email": "support@zohobackstage.com",
    "last_verified": "2026-09-23",
    "lat": 38.2527,
-   "lon": -85.7585
+   "lon": -85.7585,
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hackspacecon",
@@ -8205,7 +8279,7 @@
    "lon": -80.649,
    "typical_month": 5,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hack-lu",
@@ -8266,7 +8340,7 @@
    "lon": 6.136,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hackaday-supercon",
@@ -8309,7 +8383,7 @@
    "last_verified": "2026-09-23",
    "lat": 34.1478,
    "lon": -118.1445,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hacker-halted",
@@ -8364,7 +8438,7 @@
      "ctx": "October 10th – October 13th, 2027 Cybersecurity Conference October 14th & 15th, 2027 in Atlanta, GA Hacker Halted 2026: Cyber Carnival Where Ill"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hackfest",
@@ -8450,7 +8524,7 @@
      "ctx": "AUJOURD'HUI × Dernières nouvelles ‹ 1 / 12 › RSS POLAR 2027 21 oct. 2027 Journée banquet pour gestionnaires en sécurité de l'informa"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hack-the-bay",
@@ -8500,7 +8574,7 @@
    "lat": 37.7749,
    "lon": -122.4194,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -8545,7 +8619,7 @@
    "lon": -76.8485094,
    "type": "hacker",
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hardwear-io-usa",
@@ -8598,7 +8672,7 @@
      "ctx": "ardwear.io Security Trainings and Conference USA 2027 Date: 17th – 21st May 2027 Venue: Marriott Santa Clara, California, USA Hardwear.io is"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -8651,7 +8725,7 @@
      "ctx": "ardwear.io Security Trainings and Conference USA 2027 Date: 17th – 21st May 2027 Venue: Marriott Santa Clara, California, USA Hardwear.io is"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hexacon",
@@ -8696,7 +8770,7 @@
    "last_verified": "2026-09-23",
    "lat": 48.8566,
    "lon": 2.3522,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "hope",
@@ -8754,7 +8828,7 @@
      "ctx": "01. The organization’s first annual report will be filed by May 15, 2027. Address for Requests: HOPE On Planet Earth, 248 Route 25A,"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -8810,7 +8884,7 @@
      "ctx": "tors Villages Resources Merch Store Podcast Press & Media ​ September 22 - 23, 2027 Get Tickets George R. Brown Convention Center 1001 Avenida"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "ics-cyber-security-conference",
@@ -8854,7 +8928,7 @@
    "lat": 36.1627,
    "lon": -86.7816,
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "ieee-sp",
@@ -8954,7 +9028,7 @@
      "ctx": "foSec World 2027 | Learn from the Top Cybersecurity Experts September 20-22, 2027 Gaylord Rockies Resort & Convention Center • Denver, Colora"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "insomnihack",
@@ -9162,7 +9236,7 @@
    "lon": -75.1515534,
    "type": "hacker",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "kernelcon",
@@ -9223,7 +9297,7 @@
    "lat": 41.2565,
    "lon": -95.9345,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "labscon",
@@ -9319,7 +9393,7 @@
    "lon": -71.0589,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -9383,7 +9457,7 @@
    "lon": -118.242766,
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -9445,7 +9519,7 @@
      "ctx": "ng. Send us your speech hints at CFP before Saturday noon ! 28/06/2026 01:00 - 02:30 WORKSHOP: GeoGuessr Party EN Salle Louis Arma"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-ashville",
@@ -9503,7 +9577,7 @@
      "ctx": "sources Media Center 2023 Featured Makers A-B Tech Saturday April 10, 2027 10-3 View the 2024 Video Recap! Previous Next What is Maker"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-baton-rouge",
@@ -9554,7 +9628,7 @@
    "instagram": "https://www.instagram.com/ebrpl/",
    "sponsor_url": "https://batonrouge.makerfaire.com/sponsors/",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-bay-area",
@@ -9659,7 +9733,7 @@
    "contact_email": null,
    "instagram": "https://www.instagram.com/btxspacefest/",
    "sponsor_url": "https://www.btxspacefest.com/get-involved/vendor-info",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-brussels",
@@ -9712,7 +9786,7 @@
    "sponsor_url": "https://brussels.makerfaire.com/sponsors/",
    "cfv_url": "https://www.fablabs.brussels/",
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-buffalo",
@@ -9791,7 +9865,7 @@
    "sponsor_url": "https://calais.makerfaire.com/call-for-makers/",
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-calgary",
@@ -9834,7 +9908,7 @@
    "instagram": "https://www.instagram.com/makerfaire.calgary/",
    "sponsor_url": "https://calgary.makerfaire.com/sponsors/",
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-caserta",
@@ -9878,7 +9952,7 @@
    "sponsor_url": "https://caserta.makerfaire.com/diventa-sponsor/",
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-chisinau",
@@ -9929,7 +10003,7 @@
    "youtube": "https://www.youtube.com/@youthmakerclub5250",
    "sponsor_url": "https://chisinau.makerfaire.com/partners/",
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-coney-island",
@@ -9983,7 +10057,7 @@
    "sponsor_url": "https://coneyisland.makerfaire.com/2026-sponsor-interest-form/",
    "last_verified": "2026-09-23",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-curitiba",
@@ -10025,7 +10099,7 @@
    "youtube": "https://www.youtube.com/@MakerFaireCuritiba",
    "cfv_url": "https://dccircuitlabs.com",
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-daytona",
@@ -10059,7 +10133,7 @@
    "lon": -81.0289673,
    "description": "Mini Maker Faire",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-delft",
@@ -10111,7 +10185,7 @@
    "sponsor_url": "https://delft.makerfaire.com/partners/",
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-des-moines",
@@ -10165,7 +10239,7 @@
    "cfv_url": "https://desmoines.makerfaire.com/2026/03/24/2026-workshops-des-moines-mini-maker-faire/",
    "typical_month": 4,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-downtown-columbia",
@@ -10208,7 +10282,7 @@
    "description": "Mini Maker Faire",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-edmonton",
@@ -10260,7 +10334,7 @@
    "sponsor_url": "https://edmonton.makerfaire.com/makers-exhibits/",
    "typical_month": 7,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-electric-city",
@@ -10305,7 +10379,7 @@
    "sponsor_url": "https://electriccity.makerfaire.com/become-a-sponsor/",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-fort-worth",
@@ -10446,7 +10520,7 @@
    "sponsor_url": "https://guangzhou.makerfaire.com/become-a-sponsor/",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-hannover",
@@ -10552,7 +10626,7 @@
    "sponsor_url": "https://happyvalley.makerfaire.com/maker-exhibits/",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-hawthorne",
@@ -10601,7 +10675,7 @@
    "youtube": "https://www.youtube.com/@hawthornehighschool2416",
    "sponsor_url": "https://docs.google.com/forms/d/e/1FAIpQLSeqEB7MQ3pC03WUUFxAIpiu7dkJeTiWRJcrMePQGQGS6yf8bg/viewform?usp=header",
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-kyoto",
@@ -10644,7 +10718,7 @@
    "sponsor_url": "https://makezine.jp/blog/2026/03/mft_2026_workshop_partner.html",
    "cfv_url": "https://makezine.jp/blog/2026/03/mft_2026_workshop_partner.html",
    "typical_month": 4,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-lake-county",
@@ -10855,7 +10929,7 @@
    "instagram": "https://www.instagram.com/makerfairelouisville/",
    "sponsor_url": "https://louisville.makerfaire.com/makers-exhibits-2026/",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-lynchbur",
@@ -10925,7 +10999,7 @@
    "sponsor_url": "https://make.co/partner/",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-meridian",
@@ -10967,7 +11041,7 @@
    "twitter": "https://x.com/makerfaire",
    "instagram": "https://instagram.com/makerfaire",
    "sponsor_url": "https://meridian.makerfaire.com/2024-makers-exhibits/",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-miami",
@@ -11021,7 +11095,7 @@
    "sponsor_url": "https://miami.makerfaire.com/maker-faire-miami-home/makers-exhibits/",
    "typical_month": 4,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-minden-l-bbecke",
@@ -11068,7 +11142,7 @@
    "cfp_email": null,
    "contact_email": null,
    "typical_month": 5,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-nw-arkansas",
@@ -11120,7 +11194,7 @@
    "sponsor_url": "https://nwa.makerfaire.com/become-a-sponsor/",
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-orange-county",
@@ -11238,7 +11312,7 @@
    "sponsor_url": "https://www.makerfaireorlando.com/exhibits/",
    "cfv_url": "https://www.makerfaireorlando.com/exhibits/categories/hands-on-workshop/",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-paris",
@@ -11283,7 +11357,7 @@
    "youtube": "https://www.youtube.com/channel/UCtjPHiUM41RcPzdBrN7TEzQ/featured",
    "sponsor_url": "https://paris.makerfaire.com/decouvrez-les-makers-exposants-maker-faire-paris-2026/",
    "typical_month": 4,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-philadelphia",
@@ -11343,7 +11417,7 @@
      "ctx": "2018 Makers Get involved today! Cherry Street Pier Sunday, April 18, 2027 Previous Next What is Maker Faire? Maker Faire is a gatheri"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-porto",
@@ -11388,7 +11462,7 @@
    "cfv_url": "https://makerfaireporto.com/",
    "typical_month": 9,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-rochester",
@@ -11440,7 +11514,7 @@
    "instagram": "https://www.instagram.com/makerfaireroc/",
    "sponsor_url": "https://rochester.makerfaire.com/makers-and-exhibits-2025/",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-rocklin",
@@ -11492,7 +11566,7 @@
    "sponsor_url": "https://rocklin.makerfaire.com/sponsors/",
    "typical_month": 10,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-san-jose",
@@ -11531,7 +11605,7 @@
    "lat": 37.3382,
    "lon": -121.8863,
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-sarajevo",
@@ -11582,7 +11656,7 @@
    "instagram": "https://instagram.com/fablab_sarajevo",
    "sponsor_url": "https://sarajevo.makerfaire.com/sponsors2023/",
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-sardinia",
@@ -11626,7 +11700,7 @@
    "sponsor_docs_url": "https://sardinia.makerfaire.com/wp-content/uploads/sites/330/2026/03/MAKER-FAIRE-SARDINIA-2026-SPONSORSHIP-PACKAGE.pdf",
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-se-minnesota",
@@ -11699,7 +11773,7 @@
    "cfp_email": null,
    "contact_email": null,
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-solothurn",
@@ -11750,7 +11824,7 @@
    "sponsor_url": "https://makerfaire.ch/makerfaire-schweiz-ein-event-wie-kein-anderes/aussteller-faq-exhibitor-faq/",
    "cfv_url": "https://makerfaire.ch/1d-pong-loetworkshop/",
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-syracuse",
@@ -11805,7 +11879,7 @@
    "sponsor_docs_url": "http://syracuse.makerfaire.com/wp-content/uploads/sites/307/2026/01/Maker26-linkBrochure.pdf",
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-tokyo",
@@ -11857,7 +11931,7 @@
    "sponsor_url": "https://makezine.jp/event/mft2025/for_sponsors/",
    "sponsor_docs_url": "https://makezine.jp/wp-content/themes/makerfairetokyo/mft2025/pdf/web_MFT2025_sponsors_application.pdf",
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-trieste",
@@ -11964,7 +12038,7 @@
    "sponsor_url": "https://tulsa.makerfaire.com/sponsors/",
    "typical_month": 8,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-vrchlab",
@@ -12005,7 +12079,7 @@
    "instagram": "https://www.instagram.com/makerfaire.cz/",
    "sponsor_url": "https://makerfaire.cz/partner/",
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-waterloo",
@@ -12046,7 +12120,7 @@
    "instagram": "https://www.instagram.com/waterloomakerfaire/",
    "sponsor_url": "https://www.waterloomakerfaire.org/sponsors",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-wuppertal",
@@ -12094,7 +12168,7 @@
    "instagram": "https://www.instagram.com/makemagazinde/",
    "youtube": "https://www.youtube.com/c/makemagazinde",
    "typical_month": 6,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "maker-faire-yukon",
@@ -12134,7 +12208,7 @@
    "instagram": "https://www.instagram.com/virsa_crafts/",
    "sponsor_url": "https://makerfaireyukon.com/exhibitors/",
    "typical_month": 8,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "naclcon",
@@ -12184,7 +12258,7 @@
    "lat": 34.0351727,
    "lon": -77.8935966,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -12238,7 +12312,7 @@
    "verification_notes": "nahamcon.com only says 'back in 2026' with no date yet (2026-09-23).",
    "last_verified": "2026-09-23",
    "typical_month": 12,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "nolacon",
@@ -12288,7 +12362,7 @@
    "lon": -90.0715,
    "typical_month": 5,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -12504,7 +12578,7 @@
    "verification_notes": "Location moves each year; 2026 was May 23-24 at TU Berlin. 2027 location not announced (2026-09-23).",
    "last_verified": "2026-09-23",
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "open-sauce",
@@ -12664,7 +12738,7 @@
    "cfv_url": "https://pancakescon.com/villages-2/",
    "last_verified": "2026-09-23",
    "typical_month": 9,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "pumpcon",
@@ -12718,7 +12792,7 @@
    "lat": 39.9526,
    "lon": -75.1652,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "queen-city-con",
@@ -12778,7 +12852,7 @@
    "lon": -84.512,
    "type": "hacker",
    "typical_month": 11,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "recon",
@@ -12935,7 +13009,7 @@
    "lon": -80.8431,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "rvasec",
@@ -12988,7 +13062,7 @@
      "ctx": "ent Conference Yes, RVAsec 16 is happening. Save the dates. June 9-10, 2027 After 15 years, we weren’t quite ready to call it. We’ll se"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -13058,7 +13132,7 @@
    "lon": -111.6587085,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "sechealth",
@@ -13147,7 +13221,7 @@
    "lon": 18.0686,
    "typical_month": 9,
    "type": "hacker",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "secretcon",
@@ -13291,7 +13365,7 @@
      "ctx": "RE. CONNECT. Security Fest is ON at Elite Park Avenue Hotel May 27-28, 2027 ! Watch previous years' recordings on YouTube Prepare for t"
     }
    ],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -13344,7 +13418,7 @@
    "last_verified": "2026-09-23",
    "lat": 34.0522,
    "lon": -118.2437,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "shmoocon",
@@ -13454,7 +13528,7 @@
    "cfp_url": "https://gerald.media",
    "online": 1,
    "last_verified": "2026-09-23",
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "sleuthcon",
@@ -13516,7 +13590,7 @@
    "lon": -77.091,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -13573,7 +13647,7 @@
      "ctx": "ster Now SpiceWorld 2027 returns to Austin Tentative dates: November 2-4, 2027* *Subject to change Boost your tech-savvy across key IT top"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "steelcon",
@@ -13617,7 +13691,7 @@
    "lat": 53.3811,
    "lon": -1.4701,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "summercon",
@@ -13688,7 +13762,7 @@
      "ctx": "conference CFP sponsors volunteer merch foundation archive July 9-10, 2027 · gowanus, brooklyn America's oldest hacker conference. Sum"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "teardown",
@@ -13794,7 +13868,7 @@
    "lon": -97.1384,
    "type": "hacker",
    "typical_month": 11,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "thotcon",
@@ -13904,7 +13978,7 @@
    "last_verified": "2026-09-23",
    "lat": 38.953282,
    "lon": -77.3464516,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "toorcamp",
@@ -13946,7 +14020,7 @@
    "lon": -122.7809801,
    "typical_month": 6,
    "date_hints": [],
-   "hints_checked": "2026-11-30",
+   "hints_checked": "2026-12-07",
    "type": "hacker"
   },
   {
@@ -14011,7 +14085,7 @@
    "last_verified": "2026-09-23",
    "lat": 40.4406,
    "lon": -79.9959,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "troopers",
@@ -14184,7 +14258,7 @@
      "ctx": "Apr 2-4, 2027 VCF West = Jul 31-Aug 1, 2027 VCF Montréal = Nov. 6-7, 2027 The Vintage Computer Federation is a 501(c)(3) non-profit w"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "vcf-midwest",
@@ -14231,7 +14305,7 @@
    "lat": 42.0333608,
    "lon": -88.083406,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "vcf-southeast",
@@ -14376,7 +14450,7 @@
      "ctx": "Apr 2-4, 2027 VCF West = Jul 31-Aug 1, 2027 VCF Montréal = Nov. 6-7, 2027 The Vintage Computer Federation is a 501(c)(3) non-profit w"
     }
    ],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "wiccon",
@@ -14439,7 +14513,7 @@
    "lon": 4.6462,
    "type": "hacker",
    "typical_month": 10,
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "wwhf-deadwood",
@@ -14491,7 +14565,7 @@
    "lat": 44.3767,
    "lon": -103.7296,
    "date_hints": [],
-   "hints_checked": "2026-11-30"
+   "hints_checked": "2026-12-07"
   },
   {
    "slug": "wwhf-mile-high",
@@ -14560,6 +14634,39 @@
    "lat": 39.7392,
    "lon": -104.9903,
    "type": "hacker"
+  },
+  {
+   "slug": "wns-mini-maker-faire",
+   "name": "WNS Mini Maker Faire",
+   "type": "maker",
+   "aliases": [],
+   "editions": [
+    {
+     "year": 2026,
+     "deadlines": [],
+     "source": "makerfaire.com",
+     "start_date": "2026-12-05",
+     "dates_status": "announced",
+     "last_verified": "2026-12-07"
+    },
+    {
+     "year": 2027,
+     "deadlines": [],
+     "source": "estimated from previous year",
+     "start_date": "2027-12-04",
+     "dates_status": "estimated",
+     "notes": "Estimated: same weekend as 2026 (2026-12-05). Confirm on the website."
+    }
+   ],
+   "source": "makerfaire.com",
+   "city": "Los Angeles",
+   "region": "CA",
+   "country": "US",
+   "website": "https://www.wns-la.org/admissions/admission-events/mini-maker-faire",
+   "lat": 33.9774231,
+   "lon": -118.4276844,
+   "description": "Mini Maker Faire",
+   "typical_month": 12
   },
   {
    "slug": "wicys",
